@@ -22,7 +22,7 @@ nav{display:flex;gap:36px}nav a{display:inline-flex;align-items:center;min-heigh
 h1{font-size:clamp(40px,5.2vw,74px);line-height:1.1;max-width:10.5em}
 .pitch p{font-size:clamp(18px,1.5vw,21px);color:#c9cacd;max-width:31ch;margin:26px 0 38px}
 .acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 34px}
-@media(min-width:961px){h1{max-width:46%}.pitch p{max-width:min(34%,25ch)}}
+@media(min-width:961px){h1{max-width:38%}.pitch p{max-width:min(34%,25ch)}}
 
 .services,.systems{padding-block:clamp(72px,9vw,136px)}
 .services ul{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;margin-top:56px}
