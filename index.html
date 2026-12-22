@@ -3,113 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shani Labin | מערכות, אוטומציה ו-AI לעסקים</title>
-<meta name="description" content="מערכות ניהול, סוכני AI ואוטומציות לעסקים, בעברית. תיק עבודות של Shani Labin.">
-<meta property="og:title" content="מהבלגן של כל בוקר למערכת אחת שעובדת">
-<meta property="og:description" content="מערכות ניהול, סוכני AI ואוטומציות לעסקים. תיק עבודות.">
+<title>Shani Labin | פתרונות טכנולוגיים לעסקים</title>
+<meta name="description" content="פתרונות טכנולוגיים לעסקים: מערכות ניהול, בינה מלאכותית, אוטומציה ואתרים. תיק עבודות.">
+<meta property="og:title" content="פתרונות טכנולוגיים לעסקים | Shani Labin">
+<meta property="og:description" content="מערכות ניהול, בינה מלאכותית, אוטומציה ואתרים.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://shanilabin.github.io/img/og.png">
-<meta name="theme-color" content="#ffc4d9">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff3d14'/%3E%3Cpath d='M8 8h7v7H8zM17 8h7v7h-7zM8 17h7v7H8z' fill='%23fff'/%3E%3Cpath d='M19 18l7 2-2 7-7-2z' fill='%23ffe14d'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f45e0'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' fill='%23fff' text-anchor='middle'%3ESL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wdth,wght@75..100,400..900&family=Playpen+Sans+Hebrew:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#work">דילוג לתיק העבודות</a>
-<header class="top">
+<header class="top"><div class="wrap">
   <a class="brand" href="#top" dir="ltr">Shani Labin</a>
-  <nav aria-label="ראשי"><a href="#work">עבודות</a><a href="#line">מערכות תפעול</a><a href="#agents">סוכני AI</a><a class="cta" href="#contact">בואו נדבר</a></nav>
-</header>
+  <nav aria-label="ראשי"><a href="#services">שירותים</a><a href="#work">תיק עבודות</a><a class="btn" href="#contact">יצירת קשר</a></nav>
+</div></header>
 
 <main id="top">
-<section class="hero" id="hero">
-  <div class="stage">
-    <div class="pitch">
-      <h1>מהבלגן של כל בוקר למערכת אחת שעובדת</h1>
-      <p>מערכות ניהול, סוכני AI ואוטומציות לעסקים. בעברית, לפי הדרך שבה העסק שלך עובד באמת.</p>
-      <div class="acts"><button id="sort" class="btn" type="button">לעשות פה סדר</button><a class="lnk" href="#work">לתיק העבודות</a></div>
-    </div>
-    <div class="board" id="board" aria-label="הדגמה: הודעות, פתקים וגיליונות שהופכים ללוח עבודה אחד">
-      <div class="frame" aria-hidden="true"></div>
-      <div class="bar"><b>הבוקר</b><span>יום שלישי, 08:05 · נתונים לדוגמה</span></div>
-      <div class="cols" id="cols"></div>
-    </div>
+<section class="hero"><div class="wrap">
+  <div class="pitch">
+    <h1>פתרונות טכנולוגיים לעסקים</h1>
+    <p>אני מפתחת מערכות ניהול, כלי בינה מלאכותית ואוטומציות שפותרים בעיות אמיתיות בעבודה היומיומית של העסק.</p>
+    <div class="acts"><a class="btn" href="#contact">בואו נדבר</a><a class="btn ghost" href="#work">לתיק העבודות</a></div>
   </div>
-</section>
-
-<section class="band says">
-  <h2>אם שמעת את זה אצלך בעסק, יש לזה פתרון</h2>
-  <dl id="says"></dl>
-</section>
-
-<div id="work">
-<section class="band proj strauss">
-  <div class="txt">
-    <h2>יועץ רכב שמסביר לעובד מה יקרה לנטו שלו</h2>
-    <p>צ׳אט בעברית לעובדי שטראוס, שנבנה באתגר של החברה בהאקתון AI קוד פתוח 2026. כותבים חופשי או מעלים תלוש שכר, והבוט משווה את כל רכבי הקטלוג וגם ויתור על הרכב.</p>
-    <p>ה-AI מנהל את השיחה. את המספרים מחשב קוד, ולכל מספר יש מקור.</p>
-    <ul class="nums"><li><b>77,988</b>דגמי רכב במאגר</li><li><b>36/36</b>חישובים תואמים לגיליון הייחוס</li></ul>
-    <p class="links"><a class="btn" href="https://strauss-web.vercel.app">לאתר החי</a><a class="lnk" href="https://github.com/shanilabin/strauss-car-advisor">לקוד</a></p>
+  <div class="windows" aria-hidden="true">
+    <figure class="w1"><img src="img/shiraduo.jpg" alt=""></figure>
+    <figure class="w2"><img src="img/archai.jpg" alt=""></figure>
+    <figure class="w3"><img src="img/strauss.jpg" alt=""></figure>
   </div>
-  <a class="shot" href="https://strauss-web.vercel.app"><img src="img/strauss.jpg" width="1360" height="850" alt="דף הבית של Strauss Drive: בוחרים רכב, רואים את ההבדל"></a>
-</section>
+</div></section>
 
-<section class="band proj arch">
-  <div class="txt">
-    <h2>מעלים שרטוט, מקבלים בדיקה, הדמיה וכתב כמויות</h2>
-    <p>ArchAI היא פלטפורמה לאדריכלים ולמעצבי פנים. המערכת קוראת את התוכנית ומסמנת עליה בעיות תכנון, כמו חדר בלי חלון או מעבר צר מדי.</p>
-    <p>משם ממשיכים להדמיות לפי החומרים שבחרת, ולכתב כמויות שיורד לאקסל.</p>
-    <p class="links"><a class="btn" href="https://arch-ai-liard.vercel.app">לאתר החי</a><a class="lnk" href="https://github.com/shanilabin/ArchAI">לקוד</a></p>
-  </div>
-  <svg class="plan" viewBox="0 0 640 460" role="img" aria-label="איור: תוכנית דירה שעליה מסומנות שתי בעיות תכנון">
-    <g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="square"><path d="M40 60H190M280 60H440M540 60H600V400H400M320 400H40V300M40 210V60M250 60V130M250 200V240H40M390 60V160M390 230V400M390 250H480M560 250H600"/></g>
-    <g fill="none" stroke="#fff" stroke-width="2"><path d="M190 56H280M190 64H280M440 56H540M440 64H540M36 210V300M44 210V300M250 200A70 70 0 0 0 180 130H250M390 230A70 70 0 0 1 320 160H390M480 250A80 80 0 0 0 560 330V250M320 400A80 80 0 0 1 400 320V400"/>
-    <path d="M70 90h90v70H70zM70 90h90v22H70zM430 90h110v80H430zM452 90v80M75 270h40v90H75zM75 270h14v90H75zM150 285h70v60h-70zM440 340h50v40h-50z"/><circle cx="560" cy="360" r="16"/>
-    <path stroke-width="1.5" d="M40 435H390M390 435H600M40 427v16M390 427v16M600 427v16"/></g>
-    <g fill="#fff" font-family="Noto Sans Hebrew,sans-serif" font-size="17" text-anchor="middle"><text x="145" y="205">חדר שינה</text><text x="318" y="100">מטבח</text><text x="495" y="205">חדר הורים</text><text x="280" y="330">סלון</text><text x="440" y="308">רחצה</text></g>
-    <g class="mark"><circle cx="500" cy="330" r="62"/><circle cx="318" cy="195" r="52"/></g>
-    <g font-family="Noto Sans Hebrew,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><rect x="432" y="392" width="136" height="32" rx="4" fill="#ff3d14"/><text x="500" y="414" fill="#2b0615">אין כאן חלון</text><rect x="256" y="242" width="124" height="32" rx="4" fill="#ff3d14"/><text x="318" y="264" fill="#2b0615">מעבר צר</text></g>
-  </svg>
-</section>
+<section class="services" id="services"><div class="wrap">
+  <h2>שירותים</h2>
+  <ul id="svc"></ul>
+</div></section>
 
-<section class="band pair">
-  <article><a class="shot" href="https://naama-cakes.vercel.app"><img loading="lazy" src="img/naama.jpg" width="1360" height="850" alt="דף הבית של נעמה, קסמים מתוקים"></a>
-    <h2>אתר לעסק של עוגות, שבעלת העסק מנהלת לבד</h2>
-    <p>גלריה, מחירון, סדנאות וטיפים. מאחורי האתר יש מערכת ניהול לתמונות, למחירים, לפניות ולדיוור ללקוחות.</p>
-    <p class="links"><a class="lnk" href="https://naama-cakes.vercel.app">לאתר החי</a><a class="lnk" href="https://github.com/shanilabin/naama-cakes">לקוד</a></p></article>
-  <article><a class="shot" href="https://shanilabin.github.io/SHIRADUO/"><img loading="lazy" src="img/shiraduo.jpg" width="1360" height="850" alt="דף הבית של סטודיו האדריכלות SHIRADUO"></a>
-    <h2>אתר תדמית לסטודיו אדריכלות</h2>
-    <p>תיק פרויקטים עם סינון, מעבר בין תוכנית לתמונה ומגזין. כל התוכן יושב בקובץ אחד, כך שקל להוסיף פרויקט חדש.</p>
-    <p class="links"><a class="lnk" href="https://shanilabin.github.io/SHIRADUO/">לאתר החי</a><a class="lnk" href="https://github.com/shanilabin/SHIRADUO">לקוד</a></p></article>
-</section>
-</div>
+<section class="work" id="work"><div class="wrap">
+  <div class="head"><h2>תיק עבודות</h2><div class="tabs" id="tabs" role="group" aria-label="סינון לפי סוג"></div></div>
+  <div class="grid" id="grid"></div>
+</div></section>
 
-<section class="band line" id="line">
-  <h2>מפעל מזון שלם, מהספק ועד הגבייה</h2>
-  <p class="lead">מערכות פנימיות לחברת מזון וקייטרינג מוסדי, אחת לכל תחנה בדרך של המנה. הן פרטיות, ולכן מוצגות כאן באיור ובלי קישור.</p>
-  <ol id="stations"></ol>
-  <p class="lead">לצד הקו נבנו גם חנות מקוונת עם מנויים, מלאי ואזור אישי, ואתר הזמנות עם מנוע מחירים לחבילות קייטרינג.</p>
-</section>
-
-<section class="band agents" id="agents">
-  <h2>סוכנים שעושים את העבודה שאף אחד לא מגיע אליה</h2>
-  <div class="trio" id="trio"></div>
-</section>
-
-<section class="band rules">
-  <h2>שלושה כללים בכל מערכת</h2>
-  <ul><li><b>מספרים מחשבים בקוד</b>ה-AI קורא, מסביר ומשוחח. שכר, מחיר ומלאי יוצאים מחישוב שאפשר לבדוק.</li><li><b>אדם מאשר לפני ששולחים</b>סוכן יכול לאתר, לדרג ולהכין. ההחלטה הסופית נשארת אצלך.</li><li><b>נוח גם בשטח</b>עברית מימין לשמאל, מהטלפון ברציף הקבלה ועד המחשב במשרד.</li></ul>
-</section>
-
-<section class="band contact" id="contact">
-  <div><h2>מה הכי מבולגן אצלך?</h2><p>סמנו מה שמתאים, וההודעה תיכתב לבד. אפשר לערוך אותה לפני השליחה.</p><div class="chips" id="chips" role="group" aria-label="מה מבולגן"></div></div>
-  <div class="msg"><label for="msg">ההודעה שלך</label><textarea id="msg" rows="7"></textarea>
-    <div class="acts"><a class="btn" id="mail" href="#contact">לשלוח במייל</a><a class="btn alt" id="wa" hidden>לשלוח בוואטסאפ</a><button class="lnk" id="copy" type="button">להעתיק</button></div><p id="note" role="status"></p></div>
-</section>
+<section class="contact" id="contact"><div class="wrap">
+  <div><h2>יש בעיה בעסק שטכנולוגיה יכולה לפתור?</h2><p>כתבו לי כמה מילים ואחזור אליכם.</p></div>
+  <form id="form">
+    <label for="name">שם</label><input id="name" autocomplete="name" required>
+    <label for="phone">טלפון</label><input id="phone" type="tel" autocomplete="tel" dir="ltr" required>
+    <label for="msg">במה אפשר לעזור?</label><textarea id="msg" rows="4" required></textarea>
+    <button class="btn" type="submit">שליחה</button><p id="note" role="status"></p>
+  </form>
+</div></section>
 </main>
-<footer><span dir="ltr">Shani Labin</span><a href="https://github.com/shanilabin" dir="ltr">github.com/shanilabin</a><a href="#top">חזרה למעלה</a></footer>
+<footer><div class="wrap"><span dir="ltr">Shani Labin</span><a href="https://github.com/shanilabin" dir="ltr">GitHub</a></div></footer>
 <script src="app.js"></script>
 </body>
 </html>
