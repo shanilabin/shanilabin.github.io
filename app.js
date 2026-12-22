@@ -1,6 +1,6 @@
 // ===== פרטי קשר: משנים רק כאן =====
 // הטלפון והמייל מופיעים גם ב-index.html (פתיחה ויצירת קשר)
-const EMAIL = 'shani0548493751@gmail.com', WHATSAPP = '972548493751';
+const EMAIL = 'shani0548493751@gmail.com';
 
 const $ = s => document.querySelector(s);
 const GH = 'https://github.com/shanilabin/';
@@ -42,9 +42,7 @@ $('#systems').innerHTML = rows(SYSTEMS);
 $('#form').onsubmit = e => {
   e.preventDefault();
   const text = `היי שני, כאן ${$('#name').value}.\n${$('#msg').value}`;
-  location.href = e.submitter?.value === 'mail'
-    ? `mailto:${EMAIL}?subject=${encodeURIComponent('פנייה מהאתר')}&body=${encodeURIComponent(text)}`
-    : `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+  location.href = `mailto:${EMAIL}?subject=${encodeURIComponent('פנייה מהאתר')}&body=${encodeURIComponent(text)}`;
 };
 
 // ---------- קיר המסכים בפתיחה: צילומי מסך אמיתיים, ולמערכות פרטיות ולסוכנים מסכי המחשה ----------

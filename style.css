@@ -60,7 +60,6 @@ h1{font-size:clamp(36px,4vw,58px);line-height:1.12}
 .big{display:grid;justify-items:start;gap:6px;margin:32px 0 64px}.big a{font-weight:500;line-height:1.2;text-decoration:none}.big a:first-child{font-size:clamp(46px,8.4vw,120px);color:var(--copper)}.big a+a{font-size:clamp(21px,4.6vw,64px)}.big a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.16em}
 form{display:grid;grid-template-columns:1fr 2fr;gap:28px 48px}form .acts{grid-column:1/-1}label{font-size:15px;color:#c6d4d9}
 input{width:100%;min-height:48px;padding:8px 0;border:0;border-bottom:1px solid #7f9aa4;border-radius:0;background:none;color:#fff;font:18px/1.5 "IBM Plex Sans Hebrew",Arial,sans-serif}input:focus{outline:0;border-bottom:2px solid var(--copper)}
-form .line{background:none;color:#fff;box-shadow:inset 0 0 0 1px #7f9aa4}form .line:hover{color:var(--black)}
 footer{background:var(--black);color:#c6d4d9;border-top:1px solid #2b4a55}footer .wrap{display:flex;justify-content:space-between;align-items:center;min-height:84px}footer a{min-height:44px;display:inline-flex;align-items:center}
 
 @media(max-width:960px){.hero{min-height:0}.pitch{padding-block:16px 390px}.wall{inset:auto 0 0 0;height:380px}.wall::after{background:linear-gradient(var(--black),transparent 28%,transparent 80%,var(--black))}.tilt{inset:-40% -6%}.services ul{grid-template-columns:1fr 1fr}form{grid-template-columns:1fr}}
