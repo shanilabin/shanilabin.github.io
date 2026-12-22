@@ -5,8 +5,8 @@
 | מה משנים | איפה |
 |---|---|
 | כתובת המייל | `CONTACT_EMAIL` בראש `app.js` |
-| שירותים ופרויקטים | `SERVICES` ו-`PROJECTS` ב-`app.js` |
-| כותרות וטקסטים | `index.html` |
+| פרויקטים | `SITES` ו-`SYSTEMS` ב-`app.js` |
+| כותרות, טקסטים ושירותים | `index.html` |
 | צבעים | `:root` בראש `style.css` |
 
 הרצה מקומית: `python -m http.server 5188`

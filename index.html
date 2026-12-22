@@ -9,53 +9,59 @@
 <meta property="og:description" content="מערכות ניהול, בינה מלאכותית, אוטומציה ואתרים.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://shanilabin.github.io/img/og.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f45e0'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' fill='%23fff' text-anchor='middle'%3ESL%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0f1011">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f1011'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-weight='600' font-size='15' fill='%23fff' text-anchor='middle'%3ESL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#work">דילוג לתיק העבודות</a>
-<header class="top"><div class="wrap">
-  <a class="brand" href="#top" dir="ltr">Shani Labin</a>
-  <nav aria-label="ראשי"><a href="#services">שירותים</a><a href="#work">תיק עבודות</a><a class="btn" href="#contact">יצירת קשר</a></nav>
-</div></header>
-
 <main id="top">
-<section class="hero"><div class="wrap">
-  <div class="pitch">
-    <h1>פתרונות טכנולוגיים לעסקים</h1>
-    <p>אני מפתחת מערכות ניהול, כלי בינה מלאכותית ואוטומציות שפותרים בעיות אמיתיות בעבודה היומיומית של העסק.</p>
-    <div class="acts"><a class="btn" href="#contact">בואו נדבר</a><a class="btn ghost" href="#work">לתיק העבודות</a></div>
+<section class="hero" id="hero">
+  <canvas id="lines" aria-hidden="true"></canvas>
+  <header class="wrap">
+    <a class="brand" href="#top" dir="ltr">Shani Labin</a>
+    <nav aria-label="ראשי"><a href="#services">שירותים</a><a href="#work">תיק עבודות</a><a href="#contact">יצירת קשר</a></nav>
+  </header>
+  <div class="wrap pitch">
+    <h1>פתרונות טכנולוגיים שעושים סדר בעסק</h1>
+    <p>מערכות ניהול, בינה מלאכותית ואוטומציה, בהתאמה לדרך שבה העסק שלך עובד.</p>
+    <div class="acts"><a class="btn" href="#contact">לתיאום שיחה</a><a class="lnk" href="#work">תיק עבודות</a></div>
   </div>
-  <div class="windows" aria-hidden="true">
-    <figure class="w1"><img src="img/shiraduo.jpg" alt=""></figure>
-    <figure class="w2"><img src="img/archai.jpg" alt=""></figure>
-    <figure class="w3"><img src="img/strauss.jpg" alt=""></figure>
-  </div>
-</div></section>
+</section>
 
-<section class="services" id="services"><div class="wrap">
+<section class="services wrap" id="services">
   <h2>שירותים</h2>
-  <ul id="svc"></ul>
-</div></section>
+  <ul>
+    <li><h3>מערכות ניהול</h3><p>הזמנות, מלאי, ייצור, משלוחים וכספים במערכת אחת, שנבנית לפי תהליכי העבודה שלך.</p></li>
+    <li><h3>בינה מלאכותית</h3><p>עוזרים חכמים, סוכנים וקריאת מסמכים, שמחוברים לנתונים של העסק.</p></li>
+    <li><h3>אוטומציה וחיבורים</h3><p>חיבור בין מערכות קיימות, כולל Priority, במקום הקלדה ידנית.</p></li>
+    <li><h3>אתרים וחנויות</h3><p>אתרי תדמית, אתרי הזמנות וחנויות מקוונות, עם מערכת לעדכון עצמאי.</p></li>
+  </ul>
+</section>
 
 <section class="work" id="work"><div class="wrap">
-  <div class="head"><h2>תיק עבודות</h2><div class="tabs" id="tabs" role="group" aria-label="סינון לפי סוג"></div></div>
-  <div class="grid" id="grid"></div>
+  <h2>תיק עבודות</h2>
+  <div id="sites"></div>
 </div></section>
 
+<section class="systems wrap">
+  <h2>מערכות וכלים</h2>
+  <ul id="systems"></ul>
+</section>
+
 <section class="contact" id="contact"><div class="wrap">
-  <div><h2>יש בעיה בעסק שטכנולוגיה יכולה לפתור?</h2><p>כתבו לי כמה מילים ואחזור אליכם.</p></div>
+  <div><h2>נדבר על העסק שלך</h2><p>כמה מילים על מה שלא עובד היום, ואחזור אליך.</p></div>
   <form id="form">
     <label for="name">שם</label><input id="name" autocomplete="name" required>
     <label for="phone">טלפון</label><input id="phone" type="tel" autocomplete="tel" dir="ltr" required>
-    <label for="msg">במה אפשר לעזור?</label><textarea id="msg" rows="4" required></textarea>
+    <label for="msg">במה אפשר לעזור?</label><textarea id="msg" rows="3" required></textarea>
     <button class="btn" type="submit">שליחה</button><p id="note" role="status"></p>
   </form>
 </div></section>
 </main>
-<footer><div class="wrap"><span dir="ltr">Shani Labin</span><a href="https://github.com/shanilabin" dir="ltr">GitHub</a></div></footer>
+<footer><div class="wrap"><span dir="ltr">Shani Labin</span><a href="https://github.com/shanilabin">GitHub</a></div></footer>
 <script src="app.js"></script>
 </body>
 </html>
