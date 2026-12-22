@@ -4,8 +4,8 @@
 
 | מה משנים | איפה |
 |---|---|
-| כתובת המייל | `CONTACT_EMAIL` בראש `app.js` |
-| פרויקטים | `SITES` ו-`SYSTEMS` ב-`app.js` |
+| מייל וטלפון | בראש `app.js`, ובפתיחה וביצירת הקשר ב-`index.html` |
+| פרויקטים | `AI`, `AI_SHOTS`, `SYSTEMS`, `SITES` ב-`app.js` |
 | כותרות, טקסטים ושירותים | `index.html` |
 | צבעים | `:root` בראש `style.css` |
 
