@@ -37,53 +37,6 @@ $('#form').onsubmit = e => {
   $('#note').textContent = 'ההודעה מוכנה בתוכנת המייל שלך. נשאר רק ללחוץ שם על שליחה.';
 };
 
-// ---------- פתיחה: סבך קווים שמתיישר ----------
-{
-  const cv = $('#lines'), g = cv.getContext('2d'), hero = $('#hero');
-  const still = matchMedia('(prefers-reduced-motion:reduce)');
-  const N = 44, P = 150, rnd = (i, k) => ((Math.sin(i * k + k) * 43758.5453) % 1 + 1) % 1;
-  const L = Array.from({ length: N }, (_, i) => ({
-    a: rnd(i, 12.98) * 6.28, b: rnd(i, 78.23) * 6.28, c: rnd(i, 37.71) * 6.28,
-    f: 5 + rnd(i, 9.17) * 6, h: 4 + rnd(i, 5.31) * 7, r: .55 + rnd(i, 3.77) * .75, s: rnd(i, 21.4)
-  }));
-  let W, H, wide, paint, raf = 0, seen = true;
-  const smooth = v => { v = Math.min(1, Math.max(0, v)); return v * v * (3 - 2 * v); };
-  function size() {
-    const d = Math.min(devicePixelRatio || 1, 2);
-    W = hero.clientWidth; H = hero.clientHeight; cv.width = W * d; cv.height = H * d; g.setTransform(d, 0, 0, d, 0, 0);
-    wide = W > 960;
-    paint = g.createLinearGradient(wide ? W * .6 : W, 0, 0, 0);
-    paint.addColorStop(0, 'rgba(217,138,95,0)'); paint.addColorStop(.14, 'rgba(217,138,95,.75)');
-    paint.addColorStop(.5, 'rgba(232,190,165,.6)'); paint.addColorStop(.75, 'rgba(255,255,255,.6)'); paint.addColorStop(1, 'rgba(255,255,255,.6)');
-    draw(performance.now());
-  }
-  function point(l, i, u, t) {
-    const x0 = wide ? W * .6 : W * 1.02, cy = wide ? H * .52 : H * .77, R = wide ? Math.min(H * .2, W * .13) : Math.min(H * .1, W * .26);
-    const m = 1 - smooth((u - .3) / .36), gap = (wide ? H * .52 : H * .3) / (N - 1);
-    return [
-      x0 * (1 - u) + m * R * .75 * l.r * Math.sin(u * l.h * 3 + l.b - t * .7),
-      cy + (i - (N - 1) / 2) * gap * (1 - m) + m * R * l.r * (Math.sin(u * l.f * 2.4 + l.a + t) + .5 * Math.sin(u * l.h * 4 + l.c - t * .6))
-    ];
-  }
-  function draw(ms) {
-    const t = still.matches ? 2 : ms / 4200;
-    g.clearRect(0, 0, W, H); g.strokeStyle = paint; g.lineWidth = 1;
-    L.forEach((l, i) => {
-      g.beginPath();
-      for (let p = 0; p <= P; p++) { const q = point(l, i, p / P, t); p ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1]); }
-      g.stroke();
-    });
-    g.fillStyle = '#fff';
-    L.forEach((l, i) => {
-      if (i % 4) return;
-      const u = (l.s + t * .22) % 1; if (u < .66) return;
-      const q = point(l, i, u, t); g.beginPath(); g.arc(q[0], q[1], 2.2, 0, 7); g.fill();
-    });
-  }
-  const loop = ms => { draw(ms); raf = seen && !still.matches ? requestAnimationFrame(loop) : 0; };
-  const start = () => { if (!raf) raf = requestAnimationFrame(loop); };
-  const heroSize = new ResizeObserver(size); heroSize.observe(hero);
-  const heroSeen = new IntersectionObserver(e => { seen = e[0].isIntersecting; if (seen) start(); }); heroSeen.observe(hero);
-  still.addEventListener('change', start);
-  size(); start();
-}
+// ---------- קיר המסכים בפתיחה ----------
+$('#wall').innerHTML = [['strauss', 'bikurim', 'wall-shiraduo', 'archai'], ['wall-strauss', 'shiraduo', 'naama']]
+  .map(col => `<div class="col">${[...col, ...col].map(p => `<img src="img/${p}.jpg" width="1360" height="850" alt="">`).join('')}</div>`).join('');
